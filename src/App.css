@@ -1,0 +1,392 @@
+:root {
+  --bg: #090203;
+  --panel: #120708;
+  --muted-panel: #1b0d0e;
+  --border: #472427;
+  --text: #fbe9ea;
+  --muted: #cf9da0;
+  --link: #ff676f;
+  --accent: #ff1f2f;
+}
+
+#root {
+  min-height: 100vh;
+  color: var(--text);
+  background: var(--bg);
+}
+
+.github-shell {
+  min-height: 100vh;
+  background-image:
+    linear-gradient(180deg, #120203d9, #080102f2),
+    radial-gradient(circle at 14% 10%, #5a111899 0%, transparent 42%),
+    radial-gradient(circle at 80% 20%, #3d0c1180 0%, transparent 45%),
+    url('/macedonian.jpg');
+  background-size: auto, auto, auto, cover;
+  background-position: center, center, center, center;
+  background-repeat: no-repeat;
+}
+
+.github-layout {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 2.5rem;
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1.5rem;
+}
+
+.sidebar-card,
+.panel,
+.nodes-panel {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: linear-gradient(180deg, #140708, #0f0506);
+  box-shadow: 0 0 0 1px #0000004d inset, 0 12px 28px #00000066;
+  animation: fadeUp 0.6s ease;
+}
+
+.sidebar-card {
+  padding: 1rem;
+  position: sticky;
+  top: 1rem;
+  height: fit-content;
+}
+
+.avatar-large {
+  width: 100%;
+  max-width: 250px;
+  aspect-ratio: 1 / 1;
+  border-radius: 999px;
+  margin: 0 auto 1rem;
+  padding: 5px;
+  background: linear-gradient(160deg, #ff3644, #7d1219);
+  box-shadow: 0 0 30px #ff1f2f4f;
+}
+
+.avatar-large img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  border-radius: 999px;
+  border: 2px solid #250b0d;
+}
+
+.sidebar-card h1 {
+  margin: 0;
+  font-size: 1.9rem;
+}
+
+.username {
+  margin: 0.15rem 0 0;
+  color: var(--muted);
+}
+
+.role {
+  margin: 0.6rem 0 0;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.tagline {
+  color: var(--muted);
+  margin: 0.5rem 0 0.9rem;
+  line-height: 1.45;
+}
+
+.follow-line {
+  margin: 0.85rem 0;
+  color: var(--muted);
+}
+
+.stats-stack {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.side-stat {
+  background: var(--muted-panel);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  padding: 0.65rem;
+}
+
+.side-stat p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.side-stat h3 {
+  margin: 0.2rem 0 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.content-area {
+  display: grid;
+  gap: 1rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.45rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.55rem;
+}
+
+.tab {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  padding: 0.5rem 0.8rem;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.tab.active {
+  color: var(--text);
+  border-color: var(--border);
+  background: #2a1114;
+  box-shadow: 0 0 0 1px #ff243226 inset;
+}
+
+.panel,
+.nodes-panel {
+  padding: 1rem;
+}
+
+.panel-head h2,
+.panel-head p,
+.panel-head h3 {
+  margin: 0;
+}
+
+.panel-head p {
+  margin-top: 0.35rem;
+  color: var(--muted);
+}
+
+.pins-grid {
+  margin-top: 0.8rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+.pin-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.8rem;
+  background: #120708;
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.pin-card:hover {
+  transform: translateY(-2px);
+  border-color: #a13d45;
+}
+
+.pin-top {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.pin-top h3 {
+  margin: 0;
+  color: var(--link);
+  font-size: 1rem;
+}
+
+.pin-top span {
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.7rem;
+}
+
+.pin-meta {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.pin-meta p {
+  margin: 0;
+}
+
+.achievement-list {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+.achievement-row {
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+  animation: fadeUp 0.6s ease;
+}
+
+.achievement-row:first-child {
+  border-top: none;
+  padding-top: 0;
+}
+
+.achievement-row h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.achievement-row p {
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.nodes-canvas {
+  position: relative;
+  margin-top: 0.9rem;
+  width: 100%;
+  min-height: 520px;
+  overflow: auto;
+  touch-action: pan-x pan-y;
+  cursor: grab;
+  border: 1px dashed #5a252a;
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 20% 20%, #220b0d 0%, transparent 35%),
+    radial-gradient(circle at 70% 40%, #180809 0%, transparent 35%),
+    #0c0405;
+}
+
+.node-lines {
+  position: absolute;
+  inset: 0;
+  width: 1600px;
+  height: 700px;
+}
+
+.node-lines line {
+  stroke: #ff3241;
+  stroke-width: 1.4;
+  stroke-opacity: 0.62;
+  animation: pulseLine 2.4s ease-in-out infinite;
+}
+
+.graph-node {
+  position: absolute;
+  width: 112px;
+  height: 38px;
+  border: 1px solid #7c3138;
+  border-radius: 9px;
+  background: linear-gradient(180deg, #2a1013, #17090a);
+  color: #ffdfe2;
+  cursor: grab;
+  display: grid;
+  place-items: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  user-select: none;
+  touch-action: auto;
+  transition: box-shadow 0.25s ease, transform 0.2s ease;
+  box-shadow: 0 0 0 1px #00000066 inset;
+  animation: softGlow 2.2s ease-in-out infinite;
+}
+
+.nodes-canvas.panning {
+  cursor: grabbing;
+}
+
+.graph-node:active {
+  cursor: grabbing;
+  box-shadow: 0 0 24px #ff2e4080;
+}
+
+.osint-canvas {
+  min-height: 680px;
+}
+
+.osint-lines {
+  width: 2100px;
+  height: 860px;
+}
+
+.osint-node {
+  width: 140px;
+  height: 42px;
+  font-size: 0.78rem;
+}
+
+@keyframes softGlow {
+  0%,
+  100% {
+    box-shadow: 0 0 0 1px #00000066 inset;
+  }
+  50% {
+    box-shadow: 0 0 14px #ff334559;
+  }
+}
+
+@keyframes pulseLine {
+  0%,
+  100% {
+    stroke-opacity: 0.45;
+  }
+  50% {
+    stroke-opacity: 0.85;
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1040px) {
+  .github-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar-card {
+    position: static;
+  }
+
+  .avatar-large {
+    max-width: 190px;
+  }
+}
+
+@media (max-width: 760px) {
+  .github-layout {
+    padding: 1rem 0.65rem 2rem;
+    gap: 1rem;
+  }
+
+  .pins-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    overflow-x: auto;
+  }
+
+  .nodes-canvas {
+    min-height: 560px;
+  }
+
+  .osint-canvas {
+    min-height: 620px;
+  }
+}
+
