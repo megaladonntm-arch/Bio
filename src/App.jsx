@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+﻿import { useEffect, useMemo, useState } from 'react'
 import './App.css'
 import AchievementNodes from './components/AchievementNodes'
 import HeaderProfile from './components/HeaderProfile'
@@ -10,7 +10,7 @@ function App() {
   const tabs = useMemo(
     () => [
       { id: 'overview', label: 'Overview' },
-      { id: 'redevil-achievements', label: 'redevil achievements' },
+      { id: 'red-achievements', label: 'red achievements' },
       { id: 'osint-map', label: 'OSINT' },
     ],
     [],
@@ -63,7 +63,7 @@ function App() {
             </>
           ) : null}
 
-          {activeTab === 'redevil-achievements' ? <AchievementNodes /> : null}
+          {activeTab === 'red-achievements' ? <AchievementNodes /> : null}
           {activeTab === 'osint-map' ? <OsintNodes /> : null}
         </section>
       </main>
@@ -72,3 +72,4 @@ function App() {
 }
 
 export default App
+

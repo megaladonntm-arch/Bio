@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react'
+﻿import { useMemo, useRef, useState } from 'react'
 
 const initialNodes = [
   { id: 'py-root', label: 'Python', x: 150, y: 120 },
@@ -129,7 +129,7 @@ function AchievementNodes() {
   return (
     <section className="nodes-panel">
       <div className="panel-head">
-        <h2>redevil achievements</h2>
+        <h2>red achievements</h2>
       </div>
 
       <div
@@ -176,3 +176,4 @@ function AchievementNodes() {
 }
 
 export default AchievementNodes
+

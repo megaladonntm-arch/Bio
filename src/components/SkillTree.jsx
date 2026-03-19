@@ -1,10 +1,10 @@
-import { treeNodes } from '../data/profile'
+﻿import { treeNodes } from '../data/profile'
 
 function SkillTree() {
   return (
     <section className="panel tree-panel">
       <div className="panel-head">
-        <h2>redevil Tree</h2>
+        <h2>red Tree</h2>
         <p>Massive skill map with core engineering directions</p>
       </div>
 
@@ -27,3 +27,4 @@ function SkillTree() {
 }
 
 export default SkillTree
+

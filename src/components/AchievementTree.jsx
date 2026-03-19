@@ -1,4 +1,4 @@
-import { treeMaps } from '../data/profile'
+﻿import { treeMaps } from '../data/profile'
 
 function Node({ item }) {
   return (
@@ -19,7 +19,7 @@ function AchievementTree() {
   return (
     <section className="panel">
       <div className="panel-head">
-        <h2>redevil achievements</h2>
+        <h2>red achievements</h2>
         <p>Branch structure: 1 root - 2 branches - 4 leaves (for each track)</p>
       </div>
 
@@ -45,4 +45,5 @@ function AchievementTree() {
 }
 
 export default AchievementTree
+
 

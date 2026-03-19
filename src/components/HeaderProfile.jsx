@@ -4,7 +4,7 @@ function HeaderProfile() {
   return (
     <aside className="sidebar-card">
       <div className="avatar-large" aria-label="avatar">
-        <img src="/avatar.png" alt="redevil avatar" />
+        <img src="/avatar.png" alt="red avatar" />
       </div>
 
       <h1>{profile.nickname}</h1>
@@ -29,3 +29,4 @@ function HeaderProfile() {
 }
 
 export default HeaderProfile
+

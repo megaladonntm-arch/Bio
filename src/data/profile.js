@@ -1,7 +1,7 @@
 export const profile = {
-  nickname: 'redevil',
-  username: 'redevil-arch',
-  role: 'Owner MGD Lead, redevils, rednet',
+  nickname: 'red',
+  username: 'red-arch',
+  role: 'Owner MGD Lead, reds, rednet',
   tagline:
     'Security-first engineer focused on backend architecture, desktop systems, and resilient defensive tooling.',
   followers: 184,
@@ -44,3 +44,4 @@ export const achievements = [
       'Established defensive security workflows: threat modeling, detection engineering, anti-abuse logic, and incident triage strategy.',
   },
 ]
+
